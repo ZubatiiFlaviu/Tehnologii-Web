@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="refresh" content="2; url={% url 'login' %}">
+    <title>Loading</title>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'CSS/style.css' %}">
+    <link rel="stylesheet" href="{% static 'CSS/loading_style.css' %}">
+</head>
+<body>
+    <p class="page-navigation"><a href="{% url 'library' %}">Learning library</a></p>
+    <main class="loading-container" aria-label="Loading">
+        <img src="{% static 'MEDIA/logo.png' %}" alt="Site logo" class="logo">
+        <div class="loader" role="status" aria-label="Loading"></div>
+    </main>
+</body>
+</html>

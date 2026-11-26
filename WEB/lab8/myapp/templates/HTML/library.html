@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Search books and learning resources with Open Library.">
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'CSS/style.css' %}">
+    <link rel="stylesheet" href="{% static 'CSS/library_style.css' %}">
+    <title>Learning Library | Web Technology Community</title>
+</head>
+<body class="library-page">
+    <header class="library-header">
+        <a class="brand" href="{% url 'home' %}"><img src="{% static 'MEDIA/logo.png' %}" alt=""><span>WEB COMMUNITY</span></a>
+        <nav aria-label="Main navigation">
+            <a href="{% url 'home' %}">Home</a>
+            <a href="{% url 'galerie' %}">Gallery</a>
+            <a href="{% url 'universities' %}">Universities</a>
+            <a href="{% url 'chatbot' %}">Chatbot</a>
+            <a href="{% url 'library' %}" aria-current="page">Library</a>
+        </nav>
+    </header>
+    <main class="library-main">
+        <section class="library-intro" aria-labelledby="page-title">
+            <p class="eyebrow">LEARNING RESOURCES</p>
+            <h1 id="page-title">Find your next great resource.</h1>
+            <p>Search Open Library for books that can inspire your next project or deepen your technical knowledge.</p>
+        </section>
+        <form id="searchForm" class="search-form" role="search">
+            <label class="visually-hidden" for="queryInput">Book title, author, or topic</label>
+            <input id="queryInput" type="search" placeholder="Try: web development, Python, design..." autocomplete="off" required>
+            <button id="searchBtn" type="submit">Search</button>
+        </form>
+        <p id="status" class="status" aria-live="polite"></p>
+        <div id="results" aria-live="polite"></div>
+    </main>
+    <footer class="library-footer">Powered by the Open Library public API.</footer>
+    <script src="{% static 'JS/library.js' %}"></script>
+</body>
+</html>
