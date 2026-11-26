@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">Construim împreună</title>
+  <desc id="desc">Trei colegi discută idei în jurul unui laptop și al unei table de proiect.</desc>
+  <defs>
+    <linearGradient id="back" x2="1" y2="1"><stop stop-color="#d7d9ff"/><stop offset=".54" stop-color="#e8e5fb"/><stop offset="1" stop-color="#f8dbc5"/></linearGradient>
+    <linearGradient id="board" x2="1" y2="1"><stop stop-color="#fffefa"/><stop offset="1" stop-color="#f4f6ef"/></linearGradient>
+    <linearGradient id="table" x2="0" y2="1"><stop stop-color="#bf8a67"/><stop offset="1" stop-color="#805642"/></linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#back)"/>
+  <circle cx="1324" cy="136" r="185" fill="#fff3d3" opacity=".7"/>
+  <path d="M0 704c297-124 610-70 842-22 277 58 467-8 758-114v332H0Z" fill="#b5b3d8" opacity=".36"/>
+  <rect x="704" y="104" width="733" height="437" rx="27" fill="#596b82" opacity=".19"/>
+  <rect x="678" y="82" width="733" height="437" rx="25" fill="url(#board)"/>
+  <path d="M678 432h733" stroke="#e3e8e4" stroke-width="4"/>
+  <rect x="748" y="143" width="252" height="100" rx="14" fill="#e5efff"/>
+  <text x="775" y="185" fill="#4b6ea8" font-family="Arial, sans-serif" font-size="28" font-weight="700">OUR NEXT IDEA</text>
+  <path d="M783 212h172" stroke="#91afd7" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="1123" cy="195" r="59" fill="#f3c985"/>
+  <circle cx="1123" cy="195" r="26" fill="#f9f0d9"/>
+  <path d="m1176 239 90 73M1180 162l133-40M1067 257l-37 80" fill="none" stroke="#7c82b9" stroke-width="9" stroke-linecap="round"/>
+  <circle cx="1269" cy="316" r="24" fill="#e69b85"/>
+  <circle cx="1027" cy="342" r="24" fill="#81b7aa"/>
+  <rect x="0" y="654" width="1600" height="246" fill="url(#table)"/>
+  <path d="M0 655h1600" stroke="#e0b08d" stroke-width="9"/>
+  <ellipse cx="800" cy="750" rx="408" ry="53" fill="#594638" opacity=".2"/>
+  <path d="M591 514c-30-72-27-132 14-180 45-51 108-62 189-33l84 182-115 166H548Z" fill="#337b80"/>
+  <path d="M661 350c-5-93 38-147 126-161 88 31 111 87 69 169-52 68-120 65-195-8Z" fill="#6e4850"/>
+  <ellipse cx="755" cy="308" rx="79" ry="91" fill="#d99d7b"/>
+  <path d="M677 289c8-84 52-121 132-110 54 8 81 43 80 106-50-25-88-53-112-85-17 38-51 68-100 89Z" fill="#392e40"/>
+  <path d="M756 512c64-69 133-91 208-67l87 135-82 85H730Z" fill="#e6a56e"/>
+  <ellipse cx="1004" cy="323" rx="73" ry="84" fill="#9b604e"/>
+  <path d="M931 305c3-74 42-111 117-112 48 15 73 50 72 106-44-9-83-30-116-62-13 31-37 53-73 68Z" fill="#302d3d"/>
+  <path d="M1020 518c51-58 114-74 188-49l75 139-87 61h-185Z" fill="#667aa0"/>
+  <path d="M174 532c-35-70-26-130 29-180 49-42 109-44 179-7l58 166-102 153H129Z" fill="#d17c67"/>
+  <ellipse cx="283" cy="332" rx="75" ry="89" fill="#e4ac87"/>
+  <path d="M207 316c1-73 35-115 103-125 60 13 90 53 89 120-38-20-66-49-84-88-28 42-64 73-108 93Z" fill="#453647"/>
+  <rect x="679" y="671" width="303" height="39" rx="6" fill="#e7e9ec" transform="rotate(-4 679 671)"/>
+  <path d="M760 653h162l43 29H718Z" fill="#aeb9c2"/>
+  <rect x="1072" y="622" width="49" height="91" rx="10" fill="#f1d39c"/>
+  <path d="M1080 621c0-18 32-18 32 0" fill="none" stroke="#f1d39c" stroke-width="9"/>
+  <path d="M396 650c30-61 63-77 101-48v97H365Z" fill="#65836d"/>
+  <circle cx="430" cy="600" r="27" fill="#75a37e"/><circle cx="468" cy="582" r="33" fill="#78a47c"/>
+</svg>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galerie</title>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'CSS/style.css' %}">
+    <link rel="stylesheet" href="{% static 'CSS/galerie.css' %}">
+</head>
+<body class="gallery-page">
+    <header>
+        <a href="{% url 'home' %}">Acasa</a>
+        <a href="{% url 'galerie' %}">Galerie</a>
+        <a href="{% url 'universities' %}">Universitati</a>
+        <a href="{% url 'chatbot' %}">Chatbot</a>
+    </header>
+
+    <main>
+        <h1>Galerie foto</h1>
+        <!-- Container principal pentru carusel -->
+        <div class="carousel-container">
+            <!-- Container pentru imaginea mare -->
+            <div class="carousel-view">
+                <!-- Imaginea curenta din carusel -->
+                <img id="carousel-image" src="{% static 'MEDIA/g1.svg' %}" alt="Carusel">
+            </div>
+        </div>
+    </main>
+
+    <script src="{% static 'JS/galerie.js' %}"></script>
+</body>
+</html>

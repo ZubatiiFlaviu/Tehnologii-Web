@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">Un început plin de idei</title>
+  <desc id="desc">Un birou luminos cu laptop, caiet și o plantă lângă fereastră.</desc>
+  <defs>
+    <linearGradient id="wall" x2="0" y2="1"><stop stop-color="#d7ecf4"/><stop offset="1" stop-color="#f7e6ce"/></linearGradient>
+    <linearGradient id="window" x2="1" y2="1"><stop stop-color="#83c5dc"/><stop offset="1" stop-color="#e9f3c9"/></linearGradient>
+    <linearGradient id="desk" x2="0" y2="1"><stop stop-color="#c98654"/><stop offset="1" stop-color="#704538"/></linearGradient>
+    <linearGradient id="screen" x2="1" y2="1"><stop stop-color="#26394a"/><stop offset="1" stop-color="#172634"/></linearGradient>
+    <filter id="soft"><feGaussianBlur stdDeviation="28"/></filter>
+  </defs>
+  <rect width="1600" height="900" fill="url(#wall)"/>
+  <ellipse cx="1160" cy="140" rx="235" ry="155" fill="#fff4cf" opacity=".72" filter="url(#soft)"/>
+  <rect x="115" y="88" width="720" height="500" rx="24" fill="#f9fbf5"/>
+  <rect x="139" y="112" width="672" height="452" rx="12" fill="url(#window)"/>
+  <path d="M139 390c130-97 237-70 346-13 115 59 213 30 326-51v238H139Z" fill="#80aa91"/>
+  <path d="M139 452c132-76 265-38 368 8 109 49 191 16 304-43v147H139Z" fill="#527b70" opacity=".82"/>
+  <path d="M466 112v452M139 337h672" stroke="#f9fbf5" stroke-width="19"/>
+  <rect x="0" y="620" width="1600" height="280" fill="url(#desk)"/>
+  <path d="M0 620h1600" stroke="#f2c08d" stroke-width="9" opacity=".65"/>
+  <ellipse cx="797" cy="706" rx="428" ry="55" fill="#51372f" opacity=".22"/>
+  <path d="M505 334h552l69 328H435Z" fill="#32424d"/>
+  <rect x="535" y="357" width="493" height="270" rx="17" fill="url(#screen)"/>
+  <circle cx="781" cy="350" r="4" fill="#9db8c5"/>
+  <path d="M587 402h132M587 434h194M587 466h116M587 498h235M587 530h158" stroke="#69c4ce" stroke-width="12" stroke-linecap="round" opacity=".9"/>
+  <path d="M810 402h118M819 466h153M775 530h200" stroke="#edb374" stroke-width="12" stroke-linecap="round" opacity=".92"/>
+  <path d="M448 631h677l67 44H389Z" fill="#ced4d0"/>
+  <path d="M693 645h186l18 14H676Z" fill="#89949a"/>
+  <path d="M276 570h158v83H276Z" fill="#f6f0e2" transform="rotate(-6 276 570)"/>
+  <path d="m295 592 101-11m-95 30 75-9" stroke="#8b9aa0" stroke-width="6" stroke-linecap="round"/>
+  <path d="M1200 591h133l-17 88h-99Z" fill="#f2c47d"/>
+  <path d="M1190 584h153v25h-153Z" fill="#fbdb9d"/>
+  <path d="M1263 586c-28-68-11-119 33-153 19 58 8 111-33 153Zm-9-12c-54-37-68-82-48-134 49 34 67 79 48 134Z" fill="#527d68"/>
+  <path d="M1442 625h65v-178h-65Z" fill="#9d6545"/>
+  <path d="M1398 458c31-65 73-72 119-24-4 58-44 90-119 81-12-20-12-39 0-57Zm55-82c2-59 34-95 95-107 16 57-4 100-59 129-14-1-26-8-36-22Z" fill="#537c65"/>
+  <rect width="1600" height="900" fill="#ffc885" opacity=".07"/>
+</svg>
